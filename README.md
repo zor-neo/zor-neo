@@ -214,7 +214,7 @@ Each incident is documented with:
 ---
 
 ## 🎓 Certifications
-
+- Diploma in Computer Science Graduate
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 
